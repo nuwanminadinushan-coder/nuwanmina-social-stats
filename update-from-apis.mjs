@@ -16,7 +16,9 @@ async function getJSON(url, opts) {
   if (!r.ok || j.error?.code && j.error.code !== 'ok') throw new Error(`${r.status} ${JSON.stringify(j.error || j).slice(0, 300)}`);
   return j;
 }
+let changed = false;
 function setPlatform(key, patch) {
+  changed = true;
   data.platforms[key] = { ...data.platforms[key], ...patch, enabled: true, method: 'api', updated: now };
 }
 
@@ -77,6 +79,8 @@ async function tiktok() {
 for (const [name, fn] of [['YouTube', youtube], ['Instagram', instagram], ['TikTok', tiktok]]) {
   try { await fn(); } catch (e) { log(`::warning::${name} failed: ${e.message}`); }
 }
+
+if (!changed) { log('No API data this run; file left unchanged.'); process.exit(0); }
 
 // history: one row per day, followers per platform
 let row = data.history.find(h => h.date === today);
