@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-08T06:45:09Z",
+ "updated": "2026-12-09T06:12:30Z",
  "note": "Real numbers only, exactly as each platform reports them. 'display' keeps a platform's own rounding.",
  "platforms": {
   "facebook": {
@@ -31,27 +31,27 @@
    "enabled": true,
    "source": "Instagram Professional Dashboard",
    "method": "dashboard",
-   "updated": "2026-12-08T06:45:09Z",
+   "updated": "2026-12-09T06:12:30Z",
    "metrics": [
     {
      "key": "followers",
      "label": "Followers",
-     "value": 2315
+     "value": 2310
     },
     {
      "key": "views30",
      "label": "Views · last 30 days",
-     "value": 5448
+     "value": 5439
     },
     {
      "key": "interactions30",
      "label": "Interactions · last 30 days",
-     "value": 276
+     "value": 273
     },
     {
      "key": "posts",
      "label": "Posts",
-     "value": 380
+     "value": 378
     }
    ]
   },
@@ -62,7 +62,7 @@
    "enabled": true,
    "source": "TikTok public profile",
    "method": "profile",
-   "updated": "2026-12-08T06:45:09Z",
+   "updated": "2026-12-09T06:12:30Z",
    "metrics": [
     {
      "key": "followers",
@@ -115,6 +115,11 @@
    "date": "2026-12-08",
    "facebook": 11808,
    "instagram": 2315,
+   "tiktok": 6103
+  },
+  {
+   "date": "2026-12-09",
+   "instagram": 2310,
    "tiktok": 6103
   }
  ]
