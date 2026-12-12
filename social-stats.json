@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-10T10:15:54Z",
+ "updated": "2026-12-12T04:34:40Z",
  "note": "Real numbers only, exactly as each platform reports them. 'display' keeps a platform's own rounding.",
  "platforms": {
   "facebook": {
@@ -10,7 +10,7 @@
    "enabled": true,
    "source": "Facebook Professional Dashboard",
    "method": "dashboard",
-   "updated": "2026-12-10T10:15:54Z",
+   "updated": "2026-12-12T04:34:40Z",
    "metrics": [
     {
      "key": "followers",
@@ -20,7 +20,7 @@
     {
      "key": "views30",
      "label": "Views · last 30 days",
-     "value": 11004
+     "value": 11045
     }
    ]
   },
@@ -31,27 +31,27 @@
    "enabled": true,
    "source": "Instagram Professional Dashboard",
    "method": "dashboard",
-   "updated": "2026-12-10T10:15:54Z",
+   "updated": "2026-12-12T04:34:40Z",
    "metrics": [
     {
      "key": "followers",
      "label": "Followers",
-     "value": 2310
+     "value": 2301
     },
     {
      "key": "views30",
      "label": "Views · last 30 days",
-     "value": 4901
+     "value": 4883
     },
     {
      "key": "interactions30",
      "label": "Interactions · last 30 days",
-     "value": 263
+     "value": 260
     },
     {
      "key": "posts",
      "label": "Posts",
-     "value": 379
+     "value": 380
     }
    ]
   },
@@ -62,24 +62,24 @@
    "enabled": true,
    "source": "TikTok public profile",
    "method": "profile",
-   "updated": "2026-12-10T10:15:54Z",
+   "updated": "2026-12-12T04:34:40Z",
    "metrics": [
     {
      "key": "followers",
      "label": "Followers",
-     "value": 6105
+     "value": 6104
     },
     {
      "key": "likes",
      "label": "Total likes",
-     "value": 174200,
-     "display": "174.2K"
+     "value": 174300,
+     "display": "174.3K"
     },
     {
      "key": "topvideo",
      "label": "Most-viewed video",
-     "value": 111900,
-     "display": "111.9K"
+     "value": 112200,
+     "display": "112.2K"
     },
     {
      "key": "videos",
@@ -127,6 +127,12 @@
    "facebook": 11808,
    "instagram": 2310,
    "tiktok": 6105
+  },
+  {
+   "date": "2026-12-12",
+   "facebook": 11808,
+   "instagram": 2301,
+   "tiktok": 6104
   }
  ]
 }
