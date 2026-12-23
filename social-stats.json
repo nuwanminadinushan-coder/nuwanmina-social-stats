@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T09:11:42Z",
+  "updated": "2026-12-23T08:54:45Z",
   "note": "Real numbers only, exactly as each platform reports them. 'display' keeps a platform's own rounding.",
   "platforms": {
     "facebook": {
@@ -10,17 +10,17 @@
       "enabled": true,
       "source": "Facebook Professional Dashboard",
       "method": "dashboard",
-      "updated": "2026-12-20T09:11:42Z",
+      "updated": "2026-12-23T08:54:45Z",
       "metrics": [
         {
           "key": "followers",
           "label": "Followers",
-          "value": 11806
+          "value": 11807
         },
         {
           "key": "views30",
           "label": "Views · last 30 days",
-          "value": 12467
+          "value": 12684
         }
       ]
     },
@@ -31,27 +31,27 @@
       "enabled": true,
       "source": "Instagram Professional Dashboard",
       "method": "dashboard",
-      "updated": "2026-12-20T09:11:42Z",
+      "updated": "2026-12-23T08:54:45Z",
       "metrics": [
         {
           "key": "followers",
           "label": "Followers",
-          "value": 2283
+          "value": 2281
         },
         {
           "key": "views30",
           "label": "Views · last 30 days",
-          "value": 5983
+          "value": 9264
         },
         {
           "key": "interactions30",
           "label": "Interactions · last 30 days",
-          "value": 295
+          "value": 519
         },
         {
           "key": "posts",
           "label": "Posts",
-          "value": 383
+          "value": 385
         }
       ]
     },
@@ -62,24 +62,24 @@
       "enabled": true,
       "source": "TikTok public profile",
       "method": "profile",
-      "updated": "2026-12-20T09:11:42Z",
+      "updated": "2026-12-23T08:54:45Z",
       "metrics": [
         {
           "key": "followers",
           "label": "Followers",
-          "value": 6100
+          "value": 6099
         },
         {
           "key": "likes",
           "label": "Total likes",
-          "value": 174400,
-          "display": "174.4K"
+          "value": 174500,
+          "display": "174.5K"
         },
         {
           "key": "topvideo",
           "label": "Most-viewed video",
-          "value": 113000,
-          "display": "113K"
+          "value": 113400,
+          "display": "113.4K"
         },
         {
           "key": "videos",
@@ -156,6 +156,12 @@
       "facebook": 11806,
       "instagram": 2283,
       "tiktok": 6100
+    },
+    {
+      "date": "2026-12-23",
+      "facebook": 11807,
+      "instagram": 2281,
+      "tiktok": 6099
     }
   ]
 }
